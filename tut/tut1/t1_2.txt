@@ -1,0 +1,8 @@
+School 
+
+Attributes: name, location, no_of_students
+Behaviors: admitStudent(), expelStudent(), conductExams()
+
+
+School -> Department -> Course -> Class -> Student
+

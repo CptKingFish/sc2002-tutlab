@@ -1,0 +1,15 @@
+Student = Class
+NTU = Object
+Book = Class
+MichealJackson = Object
+Age = Attribute
+Color = Attribute
+Work = Behavior
+Person = Class
+Person1 = Object
+Result = Attribute
+Transformer = Class
+Engine = Class
+Liquid = Class
+Force = Attribute
+Shoot = Behavior
