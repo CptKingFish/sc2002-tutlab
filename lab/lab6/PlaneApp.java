@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class PlaneApp {
   private static void showMenu() {
-    System.out.println("(1) Show number of empty seats");
+    System.out.println("\n(1) Show number of empty seats");
     System.out.println("(2) Show the list of empty seats");
     System.out.println("(3) Show the list of seat assignments by seat ID");
     System.out.println("(4) Show the list of seat assignments by customer ID");
@@ -18,7 +18,7 @@ public class PlaneApp {
     int choice;
     do {
       showMenu();
-      System.out.print("Enter the number of your choice: ");
+      System.out.print("\nEnter the number of your choice: ");
       while (!sc.hasNextInt()) {
         sc.next(); // discard invalid token
         System.out.print("Enter the number of your choice: ");
